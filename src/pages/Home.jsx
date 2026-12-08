@@ -3,6 +3,8 @@ import Hero from '../components/Hero'
 import WaIcon from '../components/WaIcon'
 import Testimonials from '../components/Testimonials'
 import { galleryItems } from '../lib/images'
+import { waLink } from '../lib/whatsapp'
+import { useReveal } from '../hooks/useReveal'
 
 const bg = (url) => (url ? { backgroundImage: `url('${url}')` } : undefined)
 

@@ -83,6 +83,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Testimonials />
 
       <section className="cta reveal">
         <h2>Have something <em>in mind?</em></h2>
